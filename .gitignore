@@ -1,0 +1,9 @@
+# Sistema
+.DS_Store
+
+# Dipendenze e build
+node_modules/
+dist/
+
+# Segreti
+.env
